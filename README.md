@@ -36,7 +36,7 @@ Windows 10 / 11 (64-bit), a microphone or headset, and internet.
 
 ## Trial and full license
 - The free 10-minute trial needs no card and no API key.
-- The full Founder's License is $15 one-time and uses Google Gemini's free API tier, so there is no ongoing AI subscription. Get it at https://playclutchcall.com
+- The full Founder's License is $15 one-time and uses Google Gemini's free API tier, so there is no ongoing AI subscription. Get it at https://playclutchcall.com or direct $15 checkout: https://whop.com/checkout/plan_0cdAL523xri1j
 
 Releases: see the [Releases](../../releases) page. Latest: v1.0.6-trial.
 
